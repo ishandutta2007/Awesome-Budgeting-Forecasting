@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none" role="img" aria-label="Awesome Budgeting and Forecasting - curated FP&A, budgeting, cash-flow and forecasting resources">
+  <title>Awesome Budgeting &amp; Forecasting</title>
+  <desc>Banner for a curated list of FP&A platforms, budgeting software and open-source forecasting libraries.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070c1a"/>
+      <stop offset="0.5" stop-color="#0e1a34"/>
+      <stop offset="1" stop-color="#070c1a"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="160" y1="90" x2="1040" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="0.55" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="306" x2="0" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="60" y1="260" x2="1140" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#1e293b" stroke-opacity="0.5" stroke-width="1"/>
+    </pattern>
+    <style>
+      .bar { transform-box: fill-box; transform-origin: bottom; animation: grow 6s ease-in-out infinite; }
+      .b2 { animation-delay: .35s } .b3 { animation-delay: .7s } .b4 { animation-delay: 1.05s }
+      .b5 { animation-delay: 1.4s } .b6 { animation-delay: 1.75s } .b7 { animation-delay: 2.1s }
+      .b8 { animation-delay: 2.45s } .b9 { animation-delay: 2.8s } .b10 { animation-delay: 3.15s }
+      .b11 { animation-delay: 3.5s } .b12 { animation-delay: 3.85s }
+      @keyframes grow {
+        0%, 100% { transform: scaleY(.45) }
+        45%, 65% { transform: scaleY(1) }
+      }
+      .flow { animation: dash 9s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -400 } }
+      .dot { animation: pulse 4s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: .25 } 50% { opacity: 1 } }
+      .scan { animation: scan 11s linear infinite; }
+      @keyframes scan {
+        0% { transform: translateX(-260px) }
+        100% { transform: translateX(1260px) }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .bar, .flow, .dot, .scan { animation: none }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#grid)" opacity="0.45"/>
+
+  <!-- animated backdrop: glow + sweeping scan + forecast bars + projection line (kept in the lower half) -->
+  <ellipse cx="300" cy="330" rx="430" ry="150" fill="url(#glow)" opacity="0.4">
+    <animate attributeName="opacity" values="0.2;0.45;0.2" dur="8s" repeatCount="indefinite"/>
+  </ellipse>
+  <rect class="scan" y="186" width="220" height="160" fill="#22d3ee" opacity="0.05"/>
+
+  <g>
+    <rect class="bar"        x="80"  y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+    <rect class="bar b2"     x="170" y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+    <rect class="bar b3"     x="260" y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+    <rect class="bar b4"     x="350" y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+    <rect class="bar b5"     x="440" y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+    <rect class="bar b6"     x="530" y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+    <rect class="bar b7"     x="620" y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+    <rect class="bar b8"     x="710" y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+    <rect class="bar b9"     x="800" y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+    <rect class="bar b10"    x="890" y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+    <rect class="bar b11"    x="980" y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+    <rect class="bar b12"    x="1070" y="196" width="34" height="110" rx="6" fill="url(#barGrad)"/>
+  </g>
+
+  <path class="flow" d="M60 288 L240 262 L420 272 L600 238 L780 250 L960 214 L1140 226"
+        stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round"
+        stroke-dasharray="14 10" opacity="0.9"/>
+  <circle class="dot" cx="1140" cy="226" r="6" fill="#f472b6"/>
+  <circle class="dot" cx="60" cy="288" r="4" fill="#22d3ee"/>
+
+  <!-- foreground title + subtitle -->
+  <text x="600" y="124" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="42" font-weight="700" letter-spacing="0.5" fill="url(#titleGrad)">Awesome Budgeting &amp; Forecasting</text>
+  <text x="600" y="166" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="19" letter-spacing="2.4" fill="#93c5fd">FP&amp;A · ROLLING FORECASTS · CASH-FLOW MODELING · OPEN-SOURCE LEDGERS</text>
+  <rect x="520" y="182" width="160" height="2" rx="1" fill="#22d3ee" opacity="0.8"/>
+</svg>
