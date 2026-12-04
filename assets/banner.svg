@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none" role="img" aria-label="Awesome Budgeting and Forecasting - curated FP&A, budgeting, cash-flow and forecasting resources">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none" role="img" aria-label="Awesome Budgeting and Forecasting - curated FP&amp;A, budgeting, cash-flow and forecasting resources">
   <title>Awesome Budgeting &amp; Forecasting</title>
-  <desc>Banner for a curated list of FP&A platforms, budgeting software and open-source forecasting libraries.</desc>
+  <desc>Banner for a curated list of FP&amp;A platforms, budgeting software and open-source forecasting libraries.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#070c1a"/>
