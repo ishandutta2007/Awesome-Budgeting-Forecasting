@@ -9,7 +9,7 @@
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Budgeting-Forecasting?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Budgeting-Forecasting/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Budgeting-Forecasting?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Budgeting-Forecasting/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Budgeting-Forecasting?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Budgeting-Forecasting/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
@@ -94,9 +94,9 @@ Below is a detailed comparison of commercial SaaS platforms for corporate FP&A, 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Self-hostable, auditable alternatives to commercial FP&A suites — plus the Python/R forecasting libraries that power modern planning pipelines. Repositories are **sorted by GitHub stars (descending)**; the star badge beside each name links to that repository's stargazers page.
+Self-hostable, auditable alternatives to commercial FP&A suites — plus the Python/R forecasting libraries that power modern planning pipelines. Repositories are **sorted by GitHub_Stars (descending)**; the Stars_Badge beside each name links to that repository's stargazers page.
 
-| Open-Source Project | ⭐ Stars | What It Does | Stack / License |
+| Open-Source Project | ⭐ GitHub_Stars | What It Does | Stack / License |
 |:---|:---:|:---|:---|
 | **[Apache Superset](https://github.com/apache/superset)** [![Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white&label=%E2%AD%90)](https://github.com/apache/superset/stargazers) | 75.8k | 🧊 Self-hosted BI and SQL exploration layer used for budget vs. actual dashboards, variance drill-downs, and forecast-vs-plan reporting. | Python / Apache-2.0 |
 | **[Odoo](https://github.com/odoo/odoo)** [![Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white&label=%E2%AD%90)](https://github.com/odoo/odoo/stargazers) | 56.3k | 🏭 Full ERP with a budgeting module: analytic budgets, cost-center plans, and committed/actual spend controls tied to accounting entries. | Python / LGPL-3.0 |
@@ -162,7 +162,7 @@ If this directory saved you time, please:
 Contributions are welcome and appreciated! To add a project:
 
 1. 🍴 Fork this repository.
-2. ➕ Add your entry to the most relevant table, keeping the current sort order (**SaaS by company size**, **open source by GitHub stars**).
+2. ➕ Add your entry to the most relevant table, keeping the current sort order (**SaaS by company size**, **open source by GitHub_Stars**).
 3. 📝 Use the format `**[Name](link)**` with a one-line description and, for SaaS, concrete pricing and free-tier details.
 4. 🚀 Open a pull request describing what you added and why it belongs here.
 
@@ -172,7 +172,7 @@ Please keep entries actively maintained, genuinely about budgeting, forecasting,
 
 ## ⚖️ Disclaimer
 
-This is a community-curated list, not professional financial advice. Prices, valuations, free-tier limits, and star counts change frequently and were verified in **December 2026**; always confirm with the vendor before purchasing. Trademarks and product names belong to their respective owners. Open-source projects are listed for discovery — review their licenses and security posture before self-hosting.
+This is a community-curated list, not professional financial advice. Prices, valuations, free-tier limits, and Stars_Counts change frequently and were verified in **December 2026**; always confirm with the vendor before purchasing. Trademarks and product names belong to their respective owners. Open-source projects are listed for discovery — review their licenses and security posture before self-hosting.
 
 ---
 
